@@ -1,0 +1,15 @@
+{
+    "brand": "LETTY",
+    "title": "Sorteo promocional especial",
+    "subtitle": "Página moderna con panel de control para administrar información del sorteo.",
+    "prize": "Premio principal editable",
+    "description": "Publica aquí la descripción del premio, condiciones de participación, fecha del sorteo y canales oficiales.",
+    "draw_date": "2026-12-31",
+    "whatsapp": "593999999999",
+    "cta_text": "Consultar por WhatsApp",
+    "cta_url": "https://wa.me/593999999999",
+    "hero_image": "",
+    "terms": "Promoción sujeta a términos y condiciones. Verifique la normativa local antes de publicar un sorteo. Esta web no procesa pagos automáticamente.",
+    "goal": "1000",
+    "reserved": "320"
+}
